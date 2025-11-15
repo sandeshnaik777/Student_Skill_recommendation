@@ -1,0 +1,13 @@
+# Frontend .gitignore
+node_modules/
+.npm
+dist/
+build/
+.env.local
+.env.*.local
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
